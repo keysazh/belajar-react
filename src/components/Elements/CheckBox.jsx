@@ -5,7 +5,12 @@ function CheckBox(props) {
 
   return (
     <>
-      <input className="text-sm accent-primary" id={id} {...rest} />
+      <input
+        type="checkbox"
+        className="text-sm accent-primary"
+        id={id}
+        {...rest}
+      />
       <label htmlFor={id} className="text-sm text-gray-01 ml-6">
         {label}
       </label>

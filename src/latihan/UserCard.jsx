@@ -38,4 +38,4 @@ console.log(Object.entries(rest));
   );
 }
 
-export default UserCard
+export default UserCard;

@@ -1,6 +1,6 @@
 import React from "react";
 import TemplateCenter from "../templates/TemplateCenter";
-import OrganismLoginPanel from "../organism/OrganismLoginFormPanel";
+import OrganismLoginPanel from "../organisms/OrganismLoginPanel";
 
 const PageLogin = () => {
   return (

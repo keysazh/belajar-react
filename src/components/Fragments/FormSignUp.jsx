@@ -1,20 +1,28 @@
 import React from "react";
-import LabeledInput from "../Elements/LabeledInput";
-import CheckBox from "../Elements/CheckBox";
-import Button from "../Elements/Button";
 import { Link } from "react-router-dom";
+import LabeledInput from "../Elements/LabeledInput";
+import Button from "../Elements/Button";
 
 function FormSignUp() {
   return (
     <>
-      {/* form start */}
-      <div className="mt-16">
+      <div className="mt-10">
+        <div className="text-center font-bold text-xl mb-8">Create an account</div>
         <form action="">
           <div className="mb-6">
             <LabeledInput
+              label="Name"
+              type="text"
+              id="name"
+              placeholder="Tanzil Rakhman"
+              name="name"
+            />
+          </div>
+          <div className="mb-6">
+            <LabeledInput
               label="Email Address"
-              id="email"
               type="email"
+              id="email"
               placeholder="hello@example.com"
               name="email"
             />
@@ -22,33 +30,28 @@ function FormSignUp() {
           <div className="mb-6">
             <LabeledInput
               label="Password"
-              id="password"
               type="password"
-              placeholder="●●●●●●●●●●●●●●"
+              id="password"
+              placeholder="*************"
               name="password"
             />
           </div>
-          <div className="mb-3">
-            <CheckBox
-              label="Keep me signed in"
-              id="status"
-              type="checkbox"
-              name="status"
-            />
+          <div className="mb-3 text-xs text-gray-02">
+            By continuing, you agree to our{" "}
+            <Link to="#" className="text-primary">
+              terms of service
+            </Link>
+            .
           </div>
-          <Button>Login</Button>
+          <Button>Sign up</Button>
         </form>
       </div>
-      {/* form end */}
 
-      {/* teks start */}
-      <div className="my-9 px-7 relative flex flex-col justify-center items-center text-xs text-gray-03">
+      <div className="my-9 px-7 flex flex-col justify-center items-center text-xs text-gray-03">
         <div className="border border-gray-05 w-full"></div>
-        <div className="px-2 bg-special-mainBg absolute">or sign in with</div>
+        <div className="px-2 bg-special-mainBg absolute">or sign up with</div>
       </div>
-      {/* teks end */}
 
-      {/* sign in with google start */}
       <div className="mb-8">
         <Button type="button" variant="secondary">
           <span className="flex items-center justify-center">
@@ -80,16 +83,13 @@ function FormSignUp() {
           </span>
         </Button>
       </div>
-      {/* sign in with google end */}
 
-      {/* link start */}
-      <div className="flex justify-center text-sm text-gray-01">
-        Already have an account?&nbsp;
-        <Link to="/login" className="text-primary font-bold">
-          Sign In Here
+      <div className="flex justify-center text-sm text-gray-02">
+        Already have an account?{" "}
+        <Link to="/login" className="text-primary font-bold ml-1">
+          Sign in here
         </Link>
       </div>
-      {/* link end */}
     </>
   );
 }

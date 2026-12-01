@@ -1,6 +1,6 @@
 import React from "react";
 import TemplateCenter from "../templates/TemplateCenter";
-import OrganismRegisterPanel from "../organism/OrganismRegisterPanel";
+import OrganismRegisterPanel from "../organisms/OrganismRegisterPanel";
 
 const PageRegister = () => {
   return (

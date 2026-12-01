@@ -9,9 +9,7 @@ function Button(props) {
     secondary: "bg-gray-05 text-gray-02",
   };
 
-  const finalClasses = `${baseClasses} ${
-    variantClasses[variant] || variantClasses.primary
-  }`;
+  const finalClasses = `${baseClasses} ${variantClasses[variant] || variantClasses.primary}`;
 
   return (
     <>

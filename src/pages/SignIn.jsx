@@ -2,7 +2,7 @@ import React from "react";
 import AuthLayout from "../components/Layouts/AuthLayout";
 import FormSignIn from "../components/Fragments/FormSignIn";
 
-function SignIn() {
+function SignInPage() {
   return (
     <AuthLayout>
       <FormSignIn />
@@ -10,4 +10,4 @@ function SignIn() {
   );
 }
 
-export default SignIn;
+export default SignInPage;
