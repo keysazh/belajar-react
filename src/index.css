@@ -13,3 +13,49 @@
   --color-special-bg3: rgba(255, 255, 255, 0.08);
   --color-special-mainBg: #F4F5F7;
 }
+
+@layer utilities {
+  .theme-green {
+    --color-primary: #299D91;
+  }
+
+  .theme-blue {
+    --color-primary: #1E90FF;
+  }
+
+  .theme-purple {
+    --color-primary: #6A5ACD;
+  }
+
+  .theme-pink {
+    --color-primary: #DB7093;
+  }
+
+  .theme-brown {
+    --color-primary: #8B4513;
+  }
+
+  .theme-green .bg-primary,
+  .theme-blue .bg-primary,
+  .theme-purple .bg-primary,
+  .theme-pink .bg-primary,
+  .theme-brown .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .theme-green .text-primary,
+  .theme-blue .text-primary,
+  .theme-purple .text-primary,
+  .theme-pink .text-primary,
+  .theme-brown .text-primary {
+    color: var(--color-primary);
+  }
+
+  .theme-green .border-primary,
+  .theme-blue .border-primary,
+  .theme-purple .border-primary,
+  .theme-pink .border-primary,
+  .theme-brown .border-primary {
+    border-color: var(--color-primary);
+  }
+}
